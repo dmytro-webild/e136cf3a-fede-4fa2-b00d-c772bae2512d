@@ -40,6 +40,7 @@ export default function LandingPage() {
         { name: "Contact", id: "#contact" },
       ]}
       brandName="AME Home Mods"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DZpvbayBkjFW0RaUUboZEDGcLp/uploaded-1778503042791-jg5swba8.png"
     />
   </div>
 
